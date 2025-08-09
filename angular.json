@@ -72,10 +72,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "interview-angular:build:production"
+              "buildTarget": "interview-angular:build:production"
             },
             "development": {
-              "browserTarget": "interview-angular:build:development"
+              "buildTarget": "interview-angular:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -83,7 +83,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "interview-angular:build"
+            "buildTarget": "interview-angular:build"
           }
         },
         "test": {
@@ -107,5 +107,8 @@
       }
     }
   },
-  "defaultProject": "interview-angular"
+  "defaultProject": "interview-angular",
+  "cli": {
+    "analytics": false
+  }
 }
